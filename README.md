@@ -2,6 +2,8 @@
 
 TraceLab is an interactive coding education app that helps beginners understand program flow by stepping through visual traces. Make a prediction, follow each line as it runs, and see how values change.
 
+**Live app:** [tracelab-code-studio.embarko.app](https://tracelab-code-studio.embarko.app)
+
 ## Features
 
 - Visual code traces with step-by-step controls
